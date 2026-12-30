@@ -118,6 +118,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Obsidian_to_Anki](https://github.com/Pseudonium/Obsidian_to_Anki)** — Sync Markdown-formatted flashcards and cloze deletions directly to Anki decks.
 * **[Juggl](https://github.com/HEmile/juggl)** — Interactive, expandable local graph workspace designed for visual sensemaking.
 * **[Graph Analysis](https://github.com/SkepticMystic/graph-analysis)** — Discover hidden note connections using similarity algorithms (Co-Citations, Jaccard, Adamic-Adar).
+* **[See the Forest Atlas](https://github.com/SeeTForest/seetheforest-obsidian-plugin)** `🖥️` — Renders local vault links as an interactive knowledge constellation with personal knowledge card export and two star mini-games for resurfacing old notes.
 * **[Smart Random Note](https://github.com/erichalldev/obsidian-smart-random-note)** — Surface random notes filtered by search queries or tags to rediscover forgotten ideas.
 * **[Library](https://github.com/Kigrok/obsidian-library-plugin)** — Track movies, series, books, anime, comics, games and music as notes in a cover-card gallery, with in-app search, episode/chapter tracking, and graph links.
 
