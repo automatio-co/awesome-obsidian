@@ -322,6 +322,7 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 * **[Obsidian Server Stack](https://github.com/Jacob-Stokes/obsidian-server-stack)** — Easy-to-set-up, self-hosted, headless Obsidian server that keeps vaults in sync with your devices through Obsidian Sync, Self-hosted LiveSync or Git, and makes them available to AI tools over MCP.
 * **[PackReady](https://github.com/Foxy9795/packready)** `🖥️` — Check local vaults for missing wiki links, embedded files and Canvas file references before going offline.
 * **[Quick Capture / Fleeting Notes](https://github.com/fleetingnotes/fleeting-notes-flutter)** — Lightweight mobile scratchpad syncing quick ideas directly into Obsidian.
+* [**Rustidian**](https://github.com/MasihMoafi/rustidian) `🖥️` — Native Markdown editor that opens a local Obsidian vault in place on Linux and macOS (preview), with wikilinks, backlinks and local graphs.
 * **[SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)** `🖥️` — Local MCP server and CLI that indexes a Markdown vault into SQLite and follows wikilinks to find related notes for Claude Code, Cursor, or Codex.
 * **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
 * **[Syncthing](https://syncthing.net/)** — Free, open-source peer-to-peer file synchronization across Windows, macOS, Linux, and Android.
